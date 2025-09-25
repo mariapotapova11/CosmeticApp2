@@ -1,0 +1,11 @@
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.AssemblyInfoInputs.cache
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.AssemblyInfo.cs
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.csproj.CoreCompileInputs.cache
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\bin\Debug\net8.0\CosmeticApp.deps.json
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\bin\Debug\net8.0\CosmeticApp.dll
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\bin\Debug\net8.0\CosmeticApp.pdb
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.dll
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\refint\CosmeticApp.dll
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\CosmeticApp.pdb
+C:\Users\89831\source\repos\CosmeticApp\CosmeticApp\obj\Debug\net8.0\ref\CosmeticApp.dll
